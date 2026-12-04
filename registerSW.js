@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/agenda-del-campo-app/sw.js', { scope: '/agenda-del-campo-app/' })})}

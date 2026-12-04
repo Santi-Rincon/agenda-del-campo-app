@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#B85C38"/>
+  <!-- franjas suaves -->
+  <g stroke="#C46E4B" stroke-width="6" opacity=".55">
+    <path d="M0 96H512M0 160H512M0 224H512M0 288H512M0 352H512M0 416H512"/>
+  </g>
+  <g transform="rotate(-14 256 262)">
+    <path d="M106 266C100 204 156 156 236 152c60-3 104 6 146 32 36 22 40 76 24 116-18 46-72 72-142 74C186 376 112 338 106 266z" fill="#FFF3E2" stroke="#33211A" stroke-width="12" stroke-linejoin="round"/>
+    <g fill="#8A6A3C">
+      <ellipse cx="186" cy="220" rx="11" ry="7" transform="rotate(-20 186 220)"/>
+      <ellipse cx="296" cy="196" rx="10" ry="6"/>
+      <ellipse cx="364" cy="254" rx="11" ry="7" transform="rotate(40 364 254)"/>
+      <ellipse cx="246" cy="270" rx="10" ry="6" transform="rotate(10 246 270)"/>
+    </g>
+  </g>
+</svg>
